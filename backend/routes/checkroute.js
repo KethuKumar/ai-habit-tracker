@@ -1,6 +1,6 @@
 
 
-import {express} from "express"
+import express from "express"
 import { checkRoute } from "../controllers/check.js"
 
 const router = express.Router()
