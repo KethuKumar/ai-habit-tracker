@@ -1,10 +1,10 @@
 
 
-import {express} from "express"
+import express from "express"
 import { checkRoute } from "../controllers/check.js"
 
 const router = express.Router()
 
-router.get("/api/check-route", checkRoute)
+router.get("/check-route", checkRoute)
 
 export default router
